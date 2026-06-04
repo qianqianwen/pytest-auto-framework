@@ -1,0 +1,51 @@
+{
+  "test_cases": [
+    {
+      "case_id": "create-basic-user",
+      "description": "Create a user with minimal required fields",
+      "payload": {
+        "name": "Alice Johnson",
+        "username": "alicej",
+        "email": "alice@example.com"
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "name": "Alice Johnson",
+        "username": "alicej"
+      }
+    },
+    {
+      "case_id": "create-full-user",
+      "description": "Create a user with all fields populated",
+      "payload": {
+        "name": "Bob Smith",
+        "username": "bobsmith",
+        "email": "bob@example.com",
+        "phone": "1-800-555-0199",
+        "website": "bobsmith.dev",
+        "company": {
+          "name": "TechCorp",
+          "catchPhrase": "Innovate Everything"
+        }
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "name": "Bob Smith",
+        "email": "bob@example.com"
+      }
+    },
+    {
+      "case_id": "create-unicode-user",
+      "description": "Create a user with Unicode characters in the name",
+      "payload": {
+        "name": "Zhang Wei",
+        "username": "zhangwei",
+        "email": "zhangwei@example.cn"
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "name": "Zhang Wei"
+      }
+    }
+  ]
+}

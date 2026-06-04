@@ -1,0 +1,45 @@
+{
+  "test_cases": [
+    {
+      "case_id": "create-standard-post",
+      "description": "Create a standard blog post",
+      "payload": {
+        "title": "Getting Started with Pytest",
+        "body": "This post covers the basics of the pytest framework.",
+        "userId": 1
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "title": "Getting Started with Pytest",
+        "userId": 1
+      }
+    },
+    {
+      "case_id": "create-long-body-post",
+      "description": "Create a post with a long body text",
+      "payload": {
+        "title": "Long Content Test",
+        "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.",
+        "userId": 2
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "title": "Long Content Test",
+        "userId": 2
+      }
+    },
+    {
+      "case_id": "create-minimal-post",
+      "description": "Create a post with minimal fields",
+      "payload": {
+        "title": "Min",
+        "body": "X",
+        "userId": 1
+      },
+      "expected_status": 201,
+      "expected_fields": {
+        "title": "Min"
+      }
+    }
+  ]
+}

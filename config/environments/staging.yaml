@@ -1,0 +1,4 @@
+base_url: "https://jsonplaceholder.typicode.com"
+timeout: 15
+retry_count: 3
+log_level: "INFO"
